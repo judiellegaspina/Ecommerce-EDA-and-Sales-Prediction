@@ -1,0 +1,34 @@
+{
+  "validation": "chronological ablation",
+  "train_start": "2024-02-03 04:31:57.621140",
+  "train_end": "2025-10-31 23:59:11.434209",
+  "test_start": "2025-11-01 00:00:00",
+  "test_end": "2026-01-01 00:00:00",
+  "test_rows": 83506,
+  "scenarios": {
+    "all_features": {
+      "MAE": 132.84807340786526,
+      "RMSE": 189.27831131756207,
+      "R2": 0.7386186870700928,
+      "feature_count": 31
+    },
+    "without_customer": {
+      "MAE": 132.84864770173004,
+      "RMSE": 189.27772306815885,
+      "R2": 0.7386203117376138,
+      "feature_count": 25
+    },
+    "without_campaign": {
+      "MAE": 132.8479811382005,
+      "RMSE": 189.27914821703092,
+      "R2": 0.7386163756550761,
+      "feature_count": 28
+    },
+    "without_operational": {
+      "MAE": 132.84439328643097,
+      "RMSE": 189.27557880665856,
+      "R2": 0.7386262338632474,
+      "feature_count": 22
+    }
+  }
+}
