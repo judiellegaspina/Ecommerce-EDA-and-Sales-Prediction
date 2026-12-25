@@ -1,0 +1,219 @@
+{
+  "validation": "rolling-origin chronological backtest",
+  "target": "net_revenue_usd",
+  "excluded_features": [
+    "delivery_days",
+    "delivery_speed",
+    "rating",
+    "shipping_cost_usd",
+    "shipping_method"
+  ],
+  "feature_count": 31,
+  "folds": {
+    "fold_1": {
+      "Mean baseline": {
+        "MAE": 273.9541010636282,
+        "RMSE": 370.75535866712903,
+        "R2": -3.5572213665790997e-06,
+        "underprediction_count": 31415,
+        "mean_residual": -0.6992655140187667,
+        "fit_seconds": 0.01
+      },
+      "Ridge regression": {
+        "MAE": 132.67847328154568,
+        "RMSE": 188.6360595428655,
+        "R2": 0.7411333503734077,
+        "underprediction_count": 41446,
+        "mean_residual": 0.18259030575936258,
+        "fit_seconds": 7.35
+      },
+      "HistGradientBoosting": {
+        "MAE": 81.286875809411,
+        "RMSE": 131.83778059289966,
+        "R2": 0.8735536090932361,
+        "underprediction_count": 39837,
+        "mean_residual": 0.04859952978511514,
+        "fit_seconds": 15.93
+      },
+      "XGBoost": {
+        "MAE": 81.33665697873397,
+        "RMSE": 131.94611944742104,
+        "R2": 0.8733457068402118,
+        "underprediction_count": 40317,
+        "mean_residual": 0.31202402566112164,
+        "fit_seconds": 17.99,
+        "revenue_buckets": {
+          "<=$100": {
+            "rows": 14135,
+            "MAE": 20.809555410249523,
+            "mean_actual": 61.276362928899886
+          },
+          "$101-$300": {
+            "rows": 29718,
+            "MAE": 44.45515735690145,
+            "mean_actual": 189.5061242344707
+          },
+          "$301-$600": {
+            "rows": 23077,
+            "MAE": 88.98038997740898,
+            "mean_actual": 430.1340811197297
+          },
+          "$601-$1000": {
+            "rows": 12214,
+            "MAE": 135.63190644974594,
+            "mean_actual": 764.9809816603896
+          },
+          ">$1000": {
+            "rows": 6188,
+            "MAE": 261.04551007873107,
+            "mean_actual": 1386.1464156431803
+          }
+        }
+      }
+    },
+    "fold_2": {
+      "Mean baseline": {
+        "MAE": 272.82530507769854,
+        "RMSE": 369.9654526215271,
+        "R2": -1.095914527349251e-06,
+        "underprediction_count": 30937,
+        "mean_residual": 0.3873015860460543,
+        "fit_seconds": 0.0
+      },
+      "Ridge regression": {
+        "MAE": 132.96163105453735,
+        "RMSE": 189.06451607586965,
+        "R2": 0.7388450946527018,
+        "underprediction_count": 40538,
+        "mean_residual": -0.6166705528483287,
+        "fit_seconds": 8.26
+      },
+      "HistGradientBoosting": {
+        "MAE": 81.7465709760651,
+        "RMSE": 132.9860528299495,
+        "R2": 0.8707917261364014,
+        "underprediction_count": 39090,
+        "mean_residual": 0.18985303156678446,
+        "fit_seconds": 10.44
+      },
+      "XGBoost": {
+        "MAE": 81.81031851432878,
+        "RMSE": 133.09858039474358,
+        "R2": 0.8705729717110651,
+        "underprediction_count": 39655,
+        "mean_residual": 0.49491328764644776,
+        "fit_seconds": 15.24,
+        "revenue_buckets": {
+          "<=$100": {
+            "rows": 13686,
+            "MAE": 20.339637895132842,
+            "mean_actual": 61.456204150226505
+          },
+          "$101-$300": {
+            "rows": 29014,
+            "MAE": 44.08582251886599,
+            "mean_actual": 190.00963776108085
+          },
+          "$301-$600": {
+            "rows": 22798,
+            "MAE": 89.18481717269394,
+            "mean_actual": 429.99525572418634
+          },
+          "$601-$1000": {
+            "rows": 12088,
+            "MAE": 137.13824766824297,
+            "mean_actual": 765.3288310721376
+          },
+          ">$1000": {
+            "rows": 5987,
+            "MAE": 265.3577435587164,
+            "mean_actual": 1388.5401920828463
+          }
+        }
+      }
+    },
+    "fold_3": {
+      "Mean baseline": {
+        "MAE": 272.7789042837535,
+        "RMSE": 370.22316360540583,
+        "R2": -1.1482065964685262e-08,
+        "underprediction_count": 30970,
+        "mean_residual": -0.03967104210880519,
+        "fit_seconds": 0.01
+      },
+      "Ridge regression": {
+        "MAE": 132.84807340786526,
+        "RMSE": 189.27831131756207,
+        "R2": 0.7386186870700928,
+        "underprediction_count": 40521,
+        "mean_residual": 0.33621900599861804,
+        "fit_seconds": 15.06
+      },
+      "HistGradientBoosting": {
+        "MAE": 81.53642514150293,
+        "RMSE": 132.56409775201067,
+        "R2": 0.8717891821910512,
+        "underprediction_count": 38820,
+        "mean_residual": 0.6130953718986051,
+        "fit_seconds": 10.42
+      },
+      "XGBoost": {
+        "MAE": 81.63085941365038,
+        "RMSE": 132.72367812840048,
+        "R2": 0.8714803165823288,
+        "underprediction_count": 39345,
+        "mean_residual": 0.34006864508671625,
+        "fit_seconds": 17.79,
+        "revenue_buckets": {
+          "<=$100": {
+            "rows": 13612,
+            "MAE": 20.575665542553214,
+            "mean_actual": 61.59735527475756
+          },
+          "$101-$300": {
+            "rows": 29149,
+            "MAE": 44.00631873500012,
+            "mean_actual": 189.73535284229308
+          },
+          "$301-$600": {
+            "rows": 22891,
+            "MAE": 89.25203050755802,
+            "mean_actual": 431.40476999694204
+          },
+          "$601-$1000": {
+            "rows": 11834,
+            "MAE": 136.7370596934969,
+            "mean_actual": 765.5446383302349
+          },
+          ">$1000": {
+            "rows": 6020,
+            "MAE": 264.55744306697403,
+            "mean_actual": 1388.398111295681
+          }
+        }
+      }
+    }
+  },
+  "aggregate": {
+    "Mean baseline": {
+      "mean_MAE": 273.18610347502675,
+      "mean_RMSE": 370.3146582980207,
+      "mean_R2": -1.5548726532976787e-06
+    },
+    "Ridge regression": {
+      "mean_MAE": 132.8293925813161,
+      "mean_RMSE": 188.99296231209905,
+      "mean_R2": 0.7395323773654008
+    },
+    "HistGradientBoosting": {
+      "mean_MAE": 81.52329064232634,
+      "mean_RMSE": 132.46264372495327,
+      "mean_R2": 0.8720448391402296
+    },
+    "XGBoost": {
+      "mean_MAE": 81.59261163557106,
+      "mean_RMSE": 132.5894593235217,
+      "mean_R2": 0.8717996650445352
+    }
+  }
+}
