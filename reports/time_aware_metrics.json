@@ -1,0 +1,31 @@
+{
+  "validation_type": "chronological holdout",
+  "cutoff": "2026-01-01T00:00:00",
+  "train_rows": 955275,
+  "test_rows": 44848,
+  "train_date_range": [
+    "2024-02-03T04:31:57.621140",
+    "2025-12-31T23:57:38.192632"
+  ],
+  "test_date_range": [
+    "2026-01-01T00:02:20.507477",
+    "2026-02-02T16:03:01.727725"
+  ],
+  "excluded_post_order_features": [
+    "delivery_days",
+    "delivery_speed",
+    "rating",
+    "shipping_cost_usd",
+    "shipping_method"
+  ],
+  "Mean baseline": {
+    "MAE": 273.86350032362736,
+    "RMSE": 371.90686232076246,
+    "R2": -3.0304809806480648e-05
+  },
+  "Ridge regression": {
+    "MAE": 132.80890197871537,
+    "RMSE": 190.02717576510378,
+    "R2": 0.7389184365238457
+  }
+}
